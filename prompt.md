@@ -73,7 +73,7 @@ Use a strong animated intro hero section with:
 
 Suggested hero sample data:
 Name: Pavan P Sanu
-Title: Cloud DevOps Engineer | Migration Automation Specialist | AI Integration Builder
+Title: Senior Cloud DevOps Engineer | Migration Automation Specialist | AI/LLM Integration Engineer
 Tagline: Building scalable cloud systems, intelligent automations, and LLM-powered engineering workflows.
 
 NAVIGATION:

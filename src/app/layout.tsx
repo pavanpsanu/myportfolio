@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Pavan P Sanu | Cloud & DevOps Engineer",
-  description: "Portfolio of Pavan P Sanu - Cloud DevOps Engineer, Migration Automation Specialist & AI Integration Builder",
+  description: "Portfolio of Pavan P Sanu - Senior Cloud DevOps Engineer | Migration Automation Specialist | AI/LLM Integration Engineer",
 };
 
 export default function RootLayout({
